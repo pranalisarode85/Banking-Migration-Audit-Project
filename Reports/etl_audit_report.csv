@@ -1,0 +1,6 @@
+Metric,Value
+Total Loads,20.0
+Successful Loads,17.0
+Failed Loads,3.0
+Mismatch Loads,8.0
+ETL Reliability Score,85.0

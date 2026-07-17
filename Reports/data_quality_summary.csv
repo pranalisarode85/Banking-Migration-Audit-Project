@@ -1,0 +1,6 @@
+Metric,Value
+Duplicate Transactions,1.0
+Missing Customer IDs,1.0
+Invalid Amounts,1.0
+Inactive Customer Transactions,13.0
+Data Quality Score,71.43
